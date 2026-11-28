@@ -10,3 +10,4 @@ este es un paper para estudiar el impacto de ia en economía perú
 ## Fuentes de datos
 1. Enaho
 2. Censo
+3. enapres

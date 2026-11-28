@@ -18,3 +18,7 @@ este es un paper para estudiar el impacto de ia en economía perú
 ## Literatura
 1. libro 1
 2. libro 4
+
+## Literatura 2
+1. paper 1
+2. paper 2

@@ -6,3 +6,7 @@ este es un paper para estudiar el impacto de ia en economía perú
 2. Lima
 3. Piura
 4. Callao
+
+## Fuentes de datos
+1. Enaho
+2. Censo

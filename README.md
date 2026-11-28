@@ -1,2 +1,7 @@
 # ia-impacto-economia
 este es un paper para estudiar el impacto de ia en economía perú
+
+## Lugares de análisis
+1. Abancay
+2. Lima
+3. Piura

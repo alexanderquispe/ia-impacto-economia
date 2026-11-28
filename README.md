@@ -5,3 +5,4 @@ este es un paper para estudiar el impacto de ia en economía perú
 1. Abancay
 2. Lima
 3. Piura
+4. Callao

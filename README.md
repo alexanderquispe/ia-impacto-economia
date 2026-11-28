@@ -14,3 +14,7 @@ este es un paper para estudiar el impacto de ia en economía perú
 4. endes
 5. encuesta de empleo
 6. censo agrario
+
+## Literatura
+1. libro 1
+2. libro 2
